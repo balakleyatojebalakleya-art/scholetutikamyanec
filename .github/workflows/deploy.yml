@@ -1,7 +1,9 @@
-name: Deploy site to GitHub Pages
+name: Deploy and refresh alert dashboard
 on:
   push:
     branches: [main]
+  schedule:
+    - cron: "*/5 * * * *"
   workflow_dispatch:
 permissions:
   contents: read
@@ -15,6 +17,10 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+      - name: Fetch official alert status
+        env:
+          ALERTS_API_TOKEN: ${{ secrets.ALERTS_API_TOKEN }}
+        run: python3 scripts/update_status.py
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3
         with:
