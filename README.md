@@ -2,7 +2,7 @@
 
 Статична PWA-сторінка з офіційними посиланнями на повітряні сповіщення та серверним оновленням статусу з API alerts.in.ua.
 
-## Підключення автоматичного статусу
+## Публікація сайту\n\n1. Відкрийте **Settings → Pages**.\n2. У розділі **Build and deployment** виберіть **Source: GitHub Actions**.\n3. Після цього відкрийте вкладку **Actions** і перевірте запуск Deploy workflow.\n\n## Підключення автоматичного статусу
 
 1. Отримайте персональний API-токен на сторінці документації alerts.in.ua: https://devs.alerts.in.ua/
 2. У репозиторії відкрийте **Settings → Secrets and variables → Actions → New repository secret**.
