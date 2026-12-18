@@ -18,11 +18,11 @@
 <header class="top"><div class="brand"><div class="logo">🛡️</div><div><div class="eyebrow">Інформаційний монітор</div><h1 class="title">Що летить у Кам’янець?</h1><div class="muted">Кам’янець-Подільський · Хмельницька область</div></div></div><div class="updated">Оновлення сторінки<br><span id="clock">—</span><br><button class="refresh" id="refresh">Оновити</button></div></header>
 
 <section class="hero" aria-live="polite">
-<div class="herohead"><span>●</span> ОФІЦІЙНИЙ СТАТУС ПОВІТРЯНОЇ ТРИВОГИ</div>
-<div class="status"><span class="lamp" id="lamp"></span><h2 id="statusTitle">Статус ще не завантажено</h2></div>
-<p class="desc" id="statusDesc">Очікуємо підключення захищеного джерела статусу. Перевіряйте офіційну карту за посиланням нижче.</p><div class="muted" id="apiUpdated" style="margin-top:10px">Автоматичне оновлення: ще не налаштовано</div>
+<div class="herohead"><span>●</span> ПЕРЕВІРКА ПОВІТРЯНОЇ ОБСТАНОВКИ</div>
+<div class="status"><span class="lamp" id="lamp"></span><h2>Перевір актуальний статус</h2></div>
+<p class="desc">Натисни кнопку нижче, щоб відкрити актуальну карту повітряних тривог. Статус на сайті не визначається автоматично.</p>
 <div class="warning">Це допоміжна інформаційна сторінка, а не система оповіщення. Вона не замінює застосунок «Повітряна тривога», сирени та повідомлення місцевої влади. Якщо оголошено тривогу — негайно прямуйте в укриття.</div>
-<div class="actions"><a class="btn primary" href="https://alerts.in.ua/" target="_blank" rel="noopener">Відкрити карту тривог</a><a class="btn" href="https://www.ukrainealarm.com/" target="_blank" rel="noopener">Застосунок «Повітряна тривога»</a></div>
+<div class="actions"><a class="btn primary" href="https://alerts.in.ua/" target="_blank" rel="noopener">Перевірити тривогу на карті</a><a class="btn" href="https://www.ukrainealarm.com/" target="_blank" rel="noopener">Застосунок «Повітряна тривога»</a></div>
 </section>
 
 <div class="grid">
@@ -47,7 +47,7 @@
 <div class="sources"><a class="source" href="https://www.kam-pod.gov.ua/" target="_blank" rel="noopener"><span><b>Кам’янець-Подільська міська рада</b><small>Офіційний сайт громади</small></span><span class="arrow">↗</span></a></div>
 </section>
 </div>
-<div class="feednote"><b>Як працює моніторинг.</b> Після підключення персонального API-токена alerts.in.ua статус оновлюватиметься автоматично через серверний процес GitHub Actions. На сторінці показуються лише офіційні статуси тривог для міста/громади та області — без маршрутів або координат повітряних цілей. Дані можуть мати затримку.</div>
+<div class="feednote"><b>Без токенів і реєстрацій.</b> Сайт не збирає Telegram автоматично та не показує вигаданий статус. Кнопки відкривають першоджерела, де можна перевірити останні повідомлення. Для сигналу небезпеки користуйся офіційним застосунком, сиренами та вказівками місцевої влади.</div>
 <footer class="footer">Джерела можуть оновлюватися із затримкою. Не використовуйте цей сайт як єдине джерело інформації.<br>Інформаційний проєкт для громади · <span id="year"></span></footer>
 </main>
 <script>
