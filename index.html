@@ -20,7 +20,7 @@
 <section class="hero" aria-live="polite">
 <div class="herohead"><span>●</span> ОФІЦІЙНИЙ СТАТУС ПОВІТРЯНОЇ ТРИВОГИ</div>
 <div class="status"><span class="lamp" id="lamp"></span><h2 id="statusTitle">Статус ще не завантажено</h2></div>
-<p class="desc" id="statusDesc">Підключіть офіційне джерело даних або перевірте актуальну ситуацію за посиланнями нижче.</p>
+<p class="desc" id="statusDesc">Очікуємо підключення захищеного джерела статусу. Перевіряйте офіційну карту за посиланням нижче.</p><div class="muted" id="apiUpdated" style="margin-top:10px">Автоматичне оновлення: ще не налаштовано</div>
 <div class="warning">Це допоміжна інформаційна сторінка, а не система оповіщення. Вона не замінює застосунок «Повітряна тривога», сирени та повідомлення місцевої влади. Якщо оголошено тривогу — негайно прямуйте в укриття.</div>
 <div class="actions"><a class="btn primary" href="https://alerts.in.ua/" target="_blank" rel="noopener">Відкрити карту тривог</a><a class="btn" href="https://www.ukrainealarm.com/" target="_blank" rel="noopener">Застосунок «Повітряна тривога»</a></div>
 </section>
@@ -47,7 +47,7 @@
 <div class="sources"><a class="source" href="https://www.kam-pod.gov.ua/" target="_blank" rel="noopener"><span><b>Кам’янець-Подільська міська рада</b><small>Офіційний сайт громади</small></span><span class="arrow">↗</span></a></div>
 </section>
 </div>
-<div class="feednote"><b>Про статус вище.</b> У цій початковій версії автоматичний статус тривоги не підключено: для захищеного доступу до API alerts.in.ua потрібен персональний токен і серверний проксі. Не вводьте токени в цю сторінку та не публікуйте їх у коді GitHub.</div>
+<div class="feednote"><b>Як працює моніторинг.</b> Після підключення персонального API-токена alerts.in.ua статус оновлюватиметься автоматично через серверний процес GitHub Actions. На сторінці показуються лише офіційні статуси тривог для міста/громади та області — без маршрутів або координат повітряних цілей. Дані можуть мати затримку.</div>
 <footer class="footer">Джерела можуть оновлюватися із затримкою. Не використовуйте цей сайт як єдине джерело інформації.<br>Інформаційний проєкт для громади · <span id="year"></span></footer>
 </main>
 <script>
