@@ -1,0 +1,7 @@
+{
+  "connected": false,
+  "checkedAt": "2026-12-18T13:49:19.852Z",
+  "localStatus": "unknown",
+  "oblastStatus": "unknown",
+  "note": "Для автоматичного моніторингу потрібно налаштувати ALERTS_API_TOKEN у GitHub Secrets."
+}
